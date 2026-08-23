@@ -1,0 +1,6 @@
+{
+  "name": "MedEase AI",
+  "description": "Medical information and reports explained simply with PDF and Image OCR support in English, Hindi, and Marathi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
